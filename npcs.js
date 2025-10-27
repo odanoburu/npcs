@@ -1,7 +1,10 @@
 /*
   TODO: use https://github.com/MikeMcl/big.js/
 
-  - incluir reajustes reais
+  - não é preciso incluir reajustes reais, pois eles não afetam a
+  promoção em si (o tamanho do step é reajustado também, então o
+  mesmo número de steps é distribuído)
+
   - incluir funções
 */
 
