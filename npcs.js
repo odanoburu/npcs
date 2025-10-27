@@ -7,7 +7,7 @@
 
 const stepValue = 294.15;
 const n = 600;
-const nPeriods = 100;
+export const nPeriods = 100;
 const maxSteps = 100;
 const baseValue = 23111.96;
 const maxStepsPerPeriod = 4;
@@ -20,7 +20,7 @@ function stepsAvailable(steps) {
   return Math.floor((massaSalarial * 0.01) / stepValue);
 }
 
-function fastPerformers() {
+export function fastPerformers() {
   let steps = new Float64Array(n).fill(0);
   const historicSteps = new Array(nPeriods);
   historicSteps[0] = steps;
@@ -42,7 +42,7 @@ function fastPerformers() {
   return historicSteps;
 }
 
-function equalPerformers() {
+export function equalPerformers() {
   let steps = new Float64Array(n).fill(0);
   const historicSteps = new Array(nPeriods);
   historicSteps[0] = steps;
